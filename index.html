@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="resource/css/style.css">
+    <script src="resource/jq/jquery-3.7.1.js"></script>
+    <title>Document</title>
+</head>
+<body data-theme="light">
+    <!-- data-theme="dark" -->
+
+    <!-- sidebar -->
+    <div class="sidebar flex-column justify-content-between">
+        <div class="high_box flex-column">
+
+            <!-- profile -->
+            <div class="profile d-flex align-items-center">
+                <div class="circle">
+                    <img src="./resource/img/profile.jpg" alt="profile" title="profile">
+                </div>
+                
+                <div class="flex-column">
+                    <small class="name">Jiho Kim</small>
+                    <p class="sub_info">PRODUCT DEVELOPER</p>
+                </div>
+            </div>
+
+            <!-- nev -->
+            <nav class="flex-column">
+                <a href="#home_section" class="chk d-flex align-items-center justify-content-start">
+                    <p class="number fw-bold">01</p>
+                    <small>Home</small>
+                </a>
+
+                <a href="#skill_section" class="d-flex align-items-center justify-content-start">
+                    <p class="number fw-bold">02</p>
+                    <small>Skills</small>
+                </a>
+
+                <a href="#project_section" class="d-flex align-items-center justify-content-start">
+                    <p class="number fw-bold">03</p>
+                    <small>Project</small>
+                </a>
+            </nav>
+        </div>
+
+        <div class="low_box flex-column">
+            <!-- background type -->
+            <div class="mode_change_box" id="type_btn">
+                <div class="d-flex align-items-center justify-content-start">
+                    <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" width="20" height="20">
+                        <circle cx="10" cy="10" r="3.2" stroke="currentColor" stroke-width="1.3"></circle>
+                        <path d="M10 2v2M10 16v2M18 10h-2M4 10H2M15.7 4.3l-1.4 1.4M5.7 14.3l-1.4 1.4M15.7 15.7l-1.4-1.4M5.7 5.7 4.3 4.3" stroke="currentColor" stroke-width="1.3"></path>
+                    </svg>
+
+                    <div class="text d-flex align-items-center justify-content-between">
+                        <p>LIGHT MORE</p>
+                        <p>Dark</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- footer -->
+            <div class="info_box flex-column">
+                <div class="high flex-column">
+                    <p>Available for select projects</p>
+    
+                    <div class="d-flex align-items-center justify-content-between">
+                        <p>Let's work together</p>
+                        
+                        <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" width="20" height="20">
+                            <path d="M5 15 15 5M7 5h8v8" stroke="currentColor" stroke-width="1.4"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="low d-flex align-items-center justify-content-between">
+                    <p>ANSAN.KR</p>
+                    <p>2026</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- background_svg -->
+        <div class="background_svg">
+            <svg width="100%" opacity="0.1" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" >
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" strokeWidth="1" />
+                    </pattern>
+                </defs>
+
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+
+        <!-- main -->
+        <div id="home_section" class="home_section flex-column justify-content-between">
+            <div class="flex-column flex_box">
+                <div class="high_box d-flex align-items-center justify-content-between">
+                    <div>PORTFOLIO / 2026</div>
+                    <div class="d-flex align-items-center">
+                        <i></i>
+                        OPEN TO WORK
+                    </div>
+                </div>
+    
+                <div class="middle_box flex-column">
+                    <small>CONSIDERATE PRODUCT DEVELOPER</small>
+
+                    <h1>
+                        Thoughtful
+                        <br>
+                        engineering for <em>human</em>
+                        <br>
+                        experiences.
+                    </h1>
+                </div>
+            </div>
+
+            <div class="low_box d-flex align-items-end justify-content-between">
+                <small class="decoration">SCROLL TO EXPLORE</small>
+
+                <div class="flex-column">
+                    <div class="img_box">
+                        <img src="./resource/img/1.jpg" alt="#" title="#">
+                    </div>
+
+                    <div class="info_box d-flex align-items-center justify-content-between">
+                        <div class="flex-column">
+                            <div class="detail_info d-flex align-items-center justify-content-start">
+                                <div class="phone d-flex align-items-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+
+                                    <small>010-7103-7116</small>
+                                </div>
+
+                                <span class="circle"></span>
+
+                                <div class="email d-flex align-items-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                    </svg>
+
+                                    <small>jihogim784@gamil.com</small>
+                                </div>
+                            </div>
+
+                            <div class="name fw-bold">김지호</div>
+                        </div>
+
+                        <a href="#">
+                            <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" width="20" height="20">
+                                <path d="M5 15 15 5M7 5h8v8" stroke="currentColor" stroke-width="1.4"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- skills -->
+        <div id="skill_section" class="skill_section flex-column justify-content-between">
+            <div class="high_box">
+                <div class="head d-flex align-items-center justify-content-between">
+                    <p>PORTFOLIO / 2026</p>
+                    <p>the tools I'm picking up</p>
+                </div>
+
+                <div class="flex-column">
+                    <small>Core capabilities</small>
+                    <h1>
+                        Versatile <em>tools</em>
+                        <br>
+                        I <span>fl</span>uently work with.
+                    </h1>
+                </div>
+            </div>
+
+            <div class="low_box flex-column gap">
+                <div class="card_list">
+                    <div class="card">
+                        <div class="card_header d-flex align-items-center justify-content-between">
+                            <p class="number">01</p>
+                            <p class="type">MARKUP</p>
+                        </div>
+
+                        <div class="card_body">
+                            <h1 class="main_text">HTML</h1>
+                            <small class="sub_text">
+                                의미 있는 문서 구조와 접근성을 고려한 <br>
+                                시맨틱 마크업을 작성합니다.
+                            </small>
+                        </div>
+
+                        <div class="card_footer flex-column">
+                            <div>
+                                <div class="line"></div>
+                                <p class="text"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card_header d-flex align-items-center justify-content-between">
+                            <p class="number">02</p>
+                            <p class="type">STYLELING</p>
+                        </div>
+
+                        <div class="card_body">
+                            <h1 class="main_text">CSS</h1>
+                            <small class="sub_text">
+                                다양한 화면에 자연스럽게 대응하는 반응형<br>
+                                인터페이스를 구현합니다.
+                            </small>
+                        </div>
+
+                        <div class="card_footer flex-column">
+                            <div>
+                                <div class="line"></div>
+                                <p class="text"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card_header d-flex align-items-center justify-content-between">
+                            <p class="number">03</p>
+                            <p class="type">CLIENT-SIDE</p>
+                        </div>
+
+                        <div class="card_body">
+                            <h1 class="main_text">JS</h1>
+                            <small class="sub_text">
+                                사용자 동작에 반응하는 동적 인터랙션과 <br>
+                                상태 변화를 구현합니다.
+                            </small>
+                        </div>
+
+                        <div class="card_footer flex-column">
+                            <div>
+                                <div class="line"></div>
+                                <p class="text"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card_header d-flex align-items-center justify-content-between">
+                            <p class="number">04</p>
+                            <p class="type">SERVER</p>
+                        </div>
+
+                        <div class="card_body">
+                            <h1 class="main_text">PHP</h1>
+                            <small class="sub_text">
+                                서버 데이터와 화면을 연결하고 동적인 <br>
+                                웹 콘텐츠를 구성합니다.
+                            </small>
+                        </div>
+
+                        <div class="card_footer flex-column">
+                            <div>
+                                <div class="line"></div>
+                                <p class="text"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                </div>
+
+                <div class="detail_box d-flex align-items-center justify-content-between">
+                    <p>Also working with</p>
+                    <div class="cate d-flex">
+                        <p class="item">HTML</p>
+                        <p class="item">CSS</p>
+                        <p class="item">JS</p>
+                        <p class="item">PHP</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <!-- project -->
+        <div id="project_section" class="project_section flex-column ">
+            <div class="high_box">
+                <div class="head d-flex align-items-center justify-content-between">
+                    <p>PORTFOLIO / 2026</p>
+                    <p>Live preview collection</p>
+                </div>
+
+                <div class="flex-column">
+                    <small>What I've built</small>
+                    <h1>
+                        Work you can <br>
+                        <em>experience.</em>
+                    </h1>
+                </div>
+            </div>
+
+            <div class="low_box d-flex justify-content-between">
+                <div class="tab_box flex-column">
+                    <div data-idx="1" class="d-flex align-items-center justify-content-between chk">
+                        <div class="d-flex gap align-items-center">
+                            <div class="number d-flex align-items-center justify-content-center">01</div>
+                            <div class="text-box flex-column">
+                                <div class="main_text">First Project</div>
+                                <p class="sub_text">HTMl · CSS · JS</p>
+                            </div>  
+                        </div>
+
+                        <div class="icon d-flex align-items-center justify-content-center">
+                            <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" width="20" height="20">
+                                <path d="M5 15 15 5M7 5h8v8" stroke="currentColor" stroke-width="1.4"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div data-idx="2" class="d-flex align-items-center justify-content-between">
+                        <div class="d-flex gap align-items-center">
+                            <div class="number d-flex align-items-center justify-content-center">02</div>
+                            <div class="text-box flex-column">
+                                <div class="main_text">Second Project</div>
+                                <p class="sub_text">HTMl · CSS · JS · PHP · MYSQL</p>
+                            </div>  
+                        </div>
+
+                        <div class="icon d-flex align-items-center justify-content-center">
+                            <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" width="20" height="20">
+                                <path d="M5 15 15 5M7 5h8v8" stroke="currentColor" stroke-width="1.4"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <a href="https://github.com/Weekl-Planne/assignment-2" class="view_box">
+                    <img src="./resource/img/project1.png" alt="project" title="project">
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+<script>
+    const data = localStorage.getItem("type") || "light";
+
+    $(".project_section .low_box .tab_box > div").on("click", (e) => {
+        const like = $(e.currentTarget).data("idx") != 1 ? "https://weekl-planne.github.io/assignment-1/" : "https://github.com/Weekl-Planne/assignment-2";
+        $(".project_section .low_box .tab_box > div").removeClass("chk");
+        $(e.currentTarget).addClass("chk");
+
+        $(".project_section .low_box .view_box img").attr("src", `./resource/img/project${$(e.currentTarget).data("idx")}.png`);
+        $(".project_section .low_box .view_box ").attr("href", like)
+    })
+
+    $("body").attr("data-theme", `${JSON.parse(data)}`);
+    
+    $("#type_btn").on("click", () => {
+        const nowType = $("body").attr("data-theme");
+
+        if(nowType == "light") $("body").attr("data-theme", "dark")
+        else $("body").attr("data-theme", "light");
+
+        $(".mode_change_box .text > p:nth-child(2)").text(nowType == "light" ? "Light" : "Dark");
+
+        localStorage['type'] = JSON.stringify(nowType == "dark" ? "light" : "dark");
+    })
+
+    $(".container").on("scroll scrollend", () => {
+        const scroll = $(".container")[0].scrollTop;
+        const height = $(".container").innerHeight() * 2;
+
+        $(".sidebar .high_box > nav > a").removeClass("chk")
+        $(".sidebar .high_box > nav > a").eq(scroll <= 0 ? 0 : scroll >= height ? 2 : 1).addClass("chk");
+    })
+</script>
