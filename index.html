@@ -363,7 +363,7 @@
         $(".project_section .low_box .view_box ").attr("href", like)
     })
 
-    $("body").attr("data-theme", `${JSON.parse(data)}`);
+    $("body").attr("data-theme", `${data}`);
     
     $("#type_btn").on("click", () => {
         const nowType = $("body").attr("data-theme");
@@ -372,8 +372,7 @@
         else $("body").attr("data-theme", "light");
 
         $(".mode_change_box .text > p:nth-child(2)").text(nowType == "light" ? "Light" : "Dark");
-
-        localStorage['type'] = JSON.stringify(nowType == "dark" ? "light" : "dark");
+        localStorage.setItem("type", nowType == "dark" ? "light" : "dark");
     })
 
     $(".container").on("scroll scrollend", () => {
